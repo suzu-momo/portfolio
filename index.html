@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Webサイト、チラシ、名刺、SNS画像の制作とご依頼窓口。">
+  <title>Design Portfolio | Web &amp; Graphic Design</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" lang="en">Design Portfolio<span>.</span></a>
+      <nav aria-label="メインナビゲーション" lang="en">
+        <a href="#about">About</a>
+        <a href="#works">Works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <p class="eyebrow" lang="en">Web &amp; Graphic Design</p>
+        <h1 id="hero-title" lang="en">Design with<br><em>clarity.</em></h1>
+        <div class="hero-copy">
+          <p class="tagline">伝えたいこと、<br>見える、届くデザインを。</p>
+          <p>Webサイトから紙もの、SNS画像まで。</p>
+          <a class="text-link" href="#works">制作実績を見る</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section about split" id="about" data-reveal aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title" lang="en">About</h2>
+      </div>
+      <!-- お名前と自己紹介を差し替えます。 -->
+      <div class="about-copy">
+        <p class="intro">鈴崎と申します。</p>
+        <p>チラシ、バナー、名刺、SNS画像の制作を通して、伝えたい情報を整理し、最適な形で届けます。</p>
+      </div>
+    </section>
+
+    <section class="works" id="works" aria-labelledby="works-title">
+      <div class="wrap section">
+        <div class="section-heading" data-reveal>
+          <div>
+            <h2 id="works-title" lang="en">Works</h2>
+          
+          </div>
+  
+        </div>
+        <div class="gallery">
+          <!-- 作品の追加は figure を複製し、画像パス、代替テキスト、作品名を更新します。 -->
+          <figure class="work" data-reveal>
+            <a class="work-preview" href="./images/inoko-red.campaign-preview.jpg" aria-label="Inoko Red Campaign（仮タイトル）の画像を拡大">
+              <img src="./images/inoko-red.campaign-preview.jpg" alt="Inoko Red Campaign の制作物プレビュー" width="1601" height="2250" loading="lazy" decoding="async">
+              <span class="zoom-icon" aria-hidden="true">+</span>
+            </a>
+            <figcaption>ラーメン店新規オープン用A3ポスター <small>（紙媒体）</small></figcaption>
+          </figure>
+          <figure class="work" data-reveal>
+            <a class="work-preview" href="./images/sokkilife-preview.jpg" aria-label="Sokkilife（仮タイトル）の画像を拡大">
+              <img src="./images/sokkilife-preview.jpg" alt="Sokkilife の制作物プレビュー" width="1684" height="2250" loading="lazy" decoding="async">
+              <span class="zoom-icon" aria-hidden="true">+</span>
+            </a>
+            <figcaption>重機修理企業様折込チラシ <small>（紙媒体）</small></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section split" id="skills" data-reveal aria-labelledby="skills-title">
+      <div>
+        <h2 id="skills-title" lang="en">Skills</h2>
+  
+      </div>
+      <div>
+        <p class="draft-note">使用ツール</p>
+        <ul class="tool-list" lang="en">
+          <li>Figma</li>
+          <li>Adobe Photoshop</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap section" data-reveal>
+        <h2 id="contact-title" lang="en">Contact</h2>
+        <p class="section-label">お問い合わせ</p>
+        <p>制作のご依頼・ご相談は、メールでお気軽にお問い合わせください。</p>
+        <!-- 公開前に href と表示テキストの両方を実際のメールアドレスに差し替えます。 -->
+        <a class="email" href="mailto:hello@example.com">hello@example.com</a>
+        <p class="draft-note">［仮のメールアドレス］</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer-inner">
+    <span lang="en">Design Portfolio</span>
+    <a href="#top">ページ上部へ</a>
+  </footer>
+
+  <dialog class="lightbox" aria-labelledby="preview-title">
+    <button class="close-preview" type="button" aria-label="拡大表示を閉じる" autofocus>×</button>
+    <figure>
+      <img alt="">
+      <figcaption id="preview-title"></figcaption>
+    </figure>
+  </dialog>
+</body>
+</html>
